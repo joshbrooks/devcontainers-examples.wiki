@@ -6,3 +6,12 @@ Port Forwarding is how Docker containers communicate with each other and with th
 
 There are 2 ways to forward ports: using the `forwardPorts` property in `devcontainer.json` and `ports` in the Dockerfile.
 
+If I run `python -m http.server`, I'll get a port forwarded automatically:
+
+![image](https://github.com/joshbrooks/devcontainers-examples/assets/4409570/84185759-c585-4438-a942-b1ee3e1d4e4b)
+
+I can also specify which ports to forward in `forwardPorts` to have this always forwarded and avoid that auto detect behaviour
+
+
+
+
